@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/KernelSU-Modules/tools/main/schemas/module.schema.json
+schemaVersion: 1
+id: morphe-container
+name: Morphe Container
+summary: Groups every Morphe root-mounted app into one module card. Morphe Manager keeps full control of them; the WebUI shows each app's mount status and type (NoMount or standard bind mount).
+description: README.md
+homepage: https://github.com/Najip/Morphe-Container
+license: GPL-3.0-only
+support: https://github.com/Najip/Morphe-Container/issues
+tags:
+  - morphe
+  - root-mount
+  - webui
+metamodule: false
+authors:
+  - name: Najip
+    url: https://github.com/Najip
+release:
+  assetPattern: "Morphe-Container-*.zip"

@@ -1,0 +1,4 @@
+*.zip
+.DS_Store
+module/bin/
+node_modules/

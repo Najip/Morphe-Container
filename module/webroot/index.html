@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="system">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Morphe Container</title>
+  <script>try { document.documentElement.setAttribute('data-theme', localStorage.getItem('mc_theme') || 'system'); } catch (e) {}</script>
+  <link rel="stylesheet" type="text/css" href="/internal/insets.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top">
+    <div class="container">
+      <header>
+        <div class="title-row">
+          <div class="brand">
+            <img src="logo.png" alt="" class="logo">
+            <div>
+              <h1 data-i18n="app.title">Morphe Container</h1>
+              <div class="ver" id="ver"></div>
+            </div>
+          </div>
+          <button id="refresh" class="icon-btn" aria-label="Refresh">⟳</button>
+        </div>
+      </header>
+      <nav class="tabs">
+        <button class="tab active" data-tab="apps" data-i18n="tab.apps">Apps</button>
+        <button class="tab" data-tab="settings" data-i18n="tab.settings">Settings</button>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container" id="view"></main>
+
+  <dialog id="dlg">
+    <div class="dlg-head"><b id="dlg-title"></b><button class="icon-btn small" id="dlg-close" aria-label="Close">✕</button></div>
+    <pre id="dlg-text"></pre>
+    <div class="actions" id="dlg-actions"></div>
+  </dialog>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="i18n.js"></script>
+  <script src="version.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

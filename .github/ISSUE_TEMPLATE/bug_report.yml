@@ -1,0 +1,56 @@
+name: Bug report
+description: Something in Morphe Container is not working
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tap **Report issue** in the WebUI (Settings > Help): it fills in the fields below for you.
+        Problems with patching itself, or with Morphe Manager, go to the [Morphe project](https://github.com/MorpheApp/morphe-manager/issues).
+  - type: input
+    id: version
+    attributes:
+      label: Module version
+      description: Shown under the title in the WebUI, e.g. v0.1.0
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device, ROM and Android version
+      placeholder: Xiaomi 14T Pro, HyperOS 3, Android 15
+    validations:
+      required: true
+  - type: input
+    id: root
+    attributes:
+      label: Root manager and version
+      placeholder: KernelSU 3.x / KernelSU Next / SukiSU / APatch / Magisk
+    validations:
+      required: true
+  - type: input
+    id: mount
+    attributes:
+      label: Mount engine and number of apps
+      description: Pre-filled by Report issue (NoMount version or none, and how many Morphe apps are contained)
+      placeholder: "NoMount: 22 (605), apps: 3"
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - Module list (cards)
+        - Status card text
+        - Apps tab
+        - Settings / updater
+        - Install or update of this module
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Steps to reproduce help a lot. Error codes from the docs (e.g. MC-03) are welcome.
+    validations:
+      required: true

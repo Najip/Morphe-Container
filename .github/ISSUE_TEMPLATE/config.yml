@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Morphe itself (patching, patches, Morphe Manager)
+    url: https://github.com/MorpheApp/morphe-manager/issues
+    about: Problems with patching or with Morphe Manager belong to the Morphe project, not here.

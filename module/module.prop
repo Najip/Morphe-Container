@@ -1,0 +1,8 @@
+id=morphe-container
+name=Morphe Container
+version=v0.1.0
+versionCode=1
+author=Najip
+description=Holds every Morphe root-mounted app in one card. Morphe Manager keeps managing them.
+webuiIcon=webroot/logo.png
+updateJson=https://raw.githubusercontent.com/Najip/Morphe-Container/main/update.json
