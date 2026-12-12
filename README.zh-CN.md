@@ -1,17 +1,27 @@
-# Morphe Container
+<p align="center">
+  <img src="module/webroot/logo.png" width="128" alt="Morphe Container">
+</p>
 
-[English](README.md) | [简体中文](README.zh-CN.md) | [Bahasa Indonesia](README.id.md)
+<h1 align="center">Morphe Container</h1>
 
-<img src="module/webroot/logo.png" width="96" align="right" alt="">
+<p align="center">
+  <a href="https://github.com/Najip/Morphe-Container/releases"><img src="https://img.shields.io/github/v/release/Najip/Morphe-Container?include_prereleases&label=release" alt="release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Najip/Morphe-Container" alt="license"></a>
+  <img src="https://img.shields.io/badge/root-KernelSU%20%7C%20APatch%20%7C%20Magisk-3d85f8" alt="root">
+</p>
+
+<p align="center"><a href="README.md">English</a> | <a href="README.zh-CN.md">简体中文</a> | <a href="README.id.md">Bahasa Indonesia</a></p>
 
 一个 KernelSU / APatch / Magisk 模块，把所有 [Morphe](https://morphe.software) root 挂载的应用收进**一张模块卡片**。
 
 你在 Morphe 中用 **root 挂载** 修补的每个应用都会有自己的模块（`<包名>-morphe`），模块列表因此堆满卡片。Morphe Container 隐藏这些卡片，但不移动也不修改它们。Morphe Manager 仍然完全掌控：修补、更新、重新挂载、卸载挂载和移除都和以前一样。
 
-<p>
-<img src="docs/images/apps.png" width="260" alt="应用页">
-<img src="docs/images/settings.png" width="260" alt="设置页">
-</p>
+<table align="center">
+  <tr>
+    <td><img src="docs/images/apps.png" width="280" alt="应用页"></td>
+    <td><img src="docs/images/settings.png" width="280" alt="设置页"></td>
+  </tr>
+</table>
 
 ## 功能
 
