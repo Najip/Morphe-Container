@@ -7,10 +7,13 @@
 # the installer's own output to update.log, both in /data/adb/morphe-container.
 # The downloader chain and checksum check are the same as in OhMyKeymint-webui-addon and RKP-Mfr-Auto-Match.
 ADB="${MC_TEST_ADB:-/data/adb}"
-TMPD="${MC_TEST_TMP:-/data/local/tmp}"
 HOME_DIR="$ADB/morphe-container"
+# The download goes under the module's own data folder, which only root can enter. It used to go to /data/local/tmp,
+# where an app can ask whether a file with a known name exists; OLD_ZIP is that old place, cleared at each download.
+TMPD="${MC_TEST_TMP:-$HOME_DIR/tmp}"
 LIVE="$ADB/modules/morphe-container"
-ZIP="$TMPD/morphe_container_update.zip"
+ZIP="$TMPD/update.zip"
+OLD_ZIP=/data/local/tmp/morphe_container_update.zip
 LOG="$HOME_DIR/update.log"
 PROG="$HOME_DIR/update.progress"
 BASE="https://github.com/Najip/Morphe-Container/releases/download/"
@@ -80,7 +83,8 @@ manager() {
 fetch() {
   case "$1" in "$BASE"*.zip) ;; *) echo "UPD_RESULT=badurl"; return 1 ;; esac
   case "$1" in *[!A-Za-z0-9._/:+-]*) echo "UPD_RESULT=badurl"; return 1 ;; esac
-  rm -f "$ZIP" "$ZIP.part"; mkdir -p "$TMPD" "$HOME_DIR"
+  rm -f "$ZIP" "$ZIP.part"; mkdir -p "$HOME_DIR" "$TMPD"; chmod 700 "$TMPD" 2>/dev/null
+  [ -n "$MC_TEST_TMP" ] || rm -f "$OLD_ZIP" "$OLD_ZIP.part"
   { echo "- Downloading ${1##*/}"; echo "  from ${1%/*}"; } > "$PROG"
   [ -n "$(dl_tools)" ] || { echo "! No downloader found on this phone" >> "$PROG"; echo "UPD_RESULT=nodownloader"; return 1; }
   DL_LOG="$PROG"
