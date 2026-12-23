@@ -58,6 +58,11 @@ Found a problem? In the WebUI open **Settings > Report issue**.
 - Morphe Manager with root mount modules named `<package>-morphe` (current Morphe). Root installs of ReVanced Manager are not touched.
 - NoMount is optional; without it Morphe uses bind mounts and the container shows them as standard.
 
+## Community
+
+- News and releases: [Najip Akar Community](https://t.me/najipakar), the Telegram channel
+- Questions and help: [Najip Akar Chats](https://t.me/najipakar_chat), the Telegram chat
+
 ## Credits
 
 - [Morphe](https://github.com/MorpheApp) for Morphe Manager and its root mount modules. Morphe Container is not part of the Morphe project; it only hides and reads their cards.

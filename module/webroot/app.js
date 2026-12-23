@@ -8,6 +8,9 @@
   const REPO = 'Najip/Morphe-Container';
   const REPO_URL = 'https://github.com/' + REPO;
   const DOCS_URL = REPO_URL + '#docs';
+  // the author's Telegram: news in the channel, questions in the chat (Settings > Help)
+  const TG_CHANNEL_URL = 'https://t.me/najipakar';
+  const TG_CHAT_URL = 'https://t.me/najipakar_chat';
   const MORPHE_URL = 'https://morphe.software';
   const THEME_KEY = 'mc_theme', CH_KEY = 'mc_channel', AUTO_KEY = 'mc_autocheck';
   const CHANNELS = ['release', 'pre', 'canary'];
@@ -237,7 +240,9 @@
         h('button', { class: 'btn', onclick: reportIssue }, t('help.report'))),
       h('div', { class: 'actions', style: 'margin-top:8px' },
         h('button', { class: 'btn', onclick: () => openExternal(REPO_URL) }, t('help.repo')),
-        h('button', { class: 'btn', onclick: () => openExternal(MORPHE_URL) }, t('help.morphe'))),
+        h('button', { class: 'btn', onclick: () => openExternal(MORPHE_URL) }, t('help.morphe')),
+        h('button', { class: 'btn', onclick: () => openExternal(TG_CHANNEL_URL) }, t('help.tgChannel')),
+        h('button', { class: 'btn', onclick: () => openExternal(TG_CHAT_URL) }, t('help.tgChat'))),
       h('p', { class: 'setting-desc', style: 'margin:10px 0 0' }, t('help.reportNote'))));
     return wrap;
   }

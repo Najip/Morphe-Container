@@ -58,6 +58,11 @@ Ada masalah? Di WebUI buka **Pengaturan > Laporkan masalah**.
 - Morphe Manager dengan modul root mount bernama `<paket>-morphe` (Morphe saat ini). Instal root dari ReVanced Manager tidak disentuh.
 - NoMount opsional; tanpanya Morphe memakai bind mount dan modul ini menampilkannya sebagai standar.
 
+## Komunitas
+
+- Kabar dan rilis: [Najip Akar Community](https://t.me/najipakar), channel Telegram
+- Tanya jawab dan bantuan: [Najip Akar Chats](https://t.me/najipakar_chat), chat Telegram
+
 ## Kredit
 
 - [Morphe](https://github.com/MorpheApp) untuk Morphe Manager dan modul root mount-nya. Morphe Container bukan bagian dari proyek Morphe; ia hanya menyembunyikan dan membaca kartunya.

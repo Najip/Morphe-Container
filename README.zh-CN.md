@@ -58,6 +58,11 @@
 - 使用 `<包名>-morphe` 命名 root 挂载模块的 Morphe Manager（当前版本）。不处理 ReVanced Manager 的 root 安装。
 - NoMount 是可选的；没有它时 Morphe 使用 bind mount，本模块显示为标准。
 
+## 社区
+
+- 新闻与发布：[Najip Akar Community](https://t.me/najipakar)（Telegram 频道）
+- 提问与帮助：[Najip Akar Chats](https://t.me/najipakar_chat)（Telegram 群组）
+
 ## 致谢
 
 - [Morphe](https://github.com/MorpheApp) 提供 Morphe Manager 和它的 root 挂载模块。Morphe Container 不属于 Morphe 项目，只是隐藏并读取它们的卡片。

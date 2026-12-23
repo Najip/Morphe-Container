@@ -44,6 +44,7 @@
       'upd.fail': 'Update failed: {why}', 'upd.reload': 'Reload WebUI', 'upd.reboot': 'Reboot now', 'upd.confirm': 'Tap again to confirm',
       'help.title': 'Help', 'help.desc': 'Read the docs first; most questions are answered there.',
       'help.docs': 'Documentation', 'help.report': 'Report issue', 'help.repo': 'Repository', 'help.morphe': 'Morphe',
+      'help.tgChannel': 'Telegram Channel', 'help.tgChat': 'Telegram Chat',
       'help.reportNote': 'Opens a GitHub issue with your device and module version filled in.',
     },
     zh: {
@@ -86,6 +87,7 @@
       'upd.fail': '更新失败：{why}', 'upd.reload': '重新加载 WebUI', 'upd.reboot': '立即重启', 'upd.confirm': '再点一次确认',
       'help.title': '帮助', 'help.desc': '请先阅读文档，大多数问题都有答案。',
       'help.docs': '文档', 'help.report': '报告问题', 'help.repo': '仓库', 'help.morphe': 'Morphe',
+      'help.tgChannel': 'Telegram 频道', 'help.tgChat': 'Telegram 群组',
       'help.reportNote': '打开一个已填好设备和模块版本的 GitHub issue。',
     },
     id: {
@@ -128,6 +130,7 @@
       'upd.fail': 'Pembaruan gagal: {why}', 'upd.reload': 'Muat ulang WebUI', 'upd.reboot': 'Reboot sekarang', 'upd.confirm': 'Ketuk lagi untuk konfirmasi',
       'help.title': 'Bantuan', 'help.desc': 'Baca dokumentasi dulu; sebagian besar pertanyaan terjawab di sana.',
       'help.docs': 'Dokumentasi', 'help.report': 'Laporkan masalah', 'help.repo': 'Repositori', 'help.morphe': 'Morphe',
+      'help.tgChannel': 'Channel Telegram', 'help.tgChat': 'Chat Telegram',
       'help.reportNote': 'Membuka issue GitHub dengan perangkat dan versi modul sudah terisi.',
     },
   };
